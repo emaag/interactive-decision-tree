@@ -2,25 +2,9 @@
 
 **A web-based tool that guides users through decision-making processes using an interactive, user-friendly flow chart interface.**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![PHP Version](https://img.shields.io/badge/PHP-%3E%3D7.4-blue.svg)](https://www.php.net/)
-[![GitHub Stars](https://img.shields.io/github/stars/emaag/interactive-decision-tree.svg)](https://github.com/emaag/interactive-decision-tree/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/emaag/interactive-decision-tree.svg)](https://github.com/emaag/interactive-decision-tree/network)
-
 Think of it as a choose-your-own-adventure for decisions. Decision tree data is stored as plain XML, viewed with a lightweight client-side viewer, and edited through a PHP-driven visual editor — no database required.
 
 **Live demo:** [emaag.github.io/interactive-decision-tree](https://emaag.github.io/interactive-decision-tree/showTree.html?0003)
-
-### Status at a glance
-
-| Feature | State |
-|---------|-------|
-| XML-based data storage | ✅ Implemented |
-| Client-side viewer (HTML/CSS/JS) | ✅ Implemented |
-| Visual PHP editor (no manual XML editing) | ✅ Implemented |
-| File-based storage (no database) | ✅ Implemented |
-| Responsive design | ✅ Implemented |
-| Cross-platform hosting (any web server) | ✅ Implemented |
 
 ## Table of Contents
 
@@ -180,22 +164,3 @@ This project is licensed under the MIT License — see the LICENSE file for deta
 ## Support
 
 Found a bug or have a question? [Open an issue](https://github.com/emaag/interactive-decision-tree/issues) on GitHub.
-
-## Author
-
-**Eric Maag**
-
-- GitHub: [@emaag](https://github.com/emaag)
-
-## Acknowledgments
-
-- Thanks to all contributors who have helped improve this project
-- Inspired by the need for simple, accessible decision-making tools
-
-## Project Stats
-
-This project has been forked by organizations including legal service providers and educational institutions to help users navigate complex decision-making processes.
-
----
-
-⭐ Star this repository if you find it useful!
