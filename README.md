@@ -1,68 +1,24 @@
 # Interactive Decision Tree
 
-**A web-based tool that guides users through decision-making processes using an interactive, user-friendly flow chart interface.**
+Turn a plain XML file into a click-through flowchart. Edit trees in the browser with a PHP editor. No database.
 
-Think of it as a choose-your-own-adventure for decisions. Decision tree data is stored as plain XML, viewed with a lightweight client-side viewer, and edited through a PHP-driven visual editor — no database required.
+**[Try the live demo](https://emaag.github.io/interactive-decision-tree/showTree.html?0003)**
 
-**Live demo:** [emaag.github.io/interactive-decision-tree](https://emaag.github.io/interactive-decision-tree/showTree.html?0003)
+![A decision tree asking a question with five numbered answers](docs/screenshot.png)
 
-## Table of Contents
+## Quick start
 
-- [Demo](#demo)
-- [Environment Requirements](#environment-requirements)
-- [Setup Instructions](#setup-instructions)
-- [Usage](#usage)
-- [Architectural Decisions](#architectural-decisions)
-- [Contributing](#contributing)
-- [License](#license)
-- [Support](#support)
-
-## Demo
-
-[View Live Demo](https://emaag.github.io/interactive-decision-tree/showTree.html?0003)
-
-## Environment Requirements
-
-| Requirement | Notes |
-|--------------|-------|
-| Web server | Apache, Nginx, or any HTTP server |
-| PHP | 7.4+ (8.x recommended) |
-| Write permissions | Required on the `xml/` directory |
-
-## Setup Instructions
-
-### Quick Start
-
-1. Clone the repository:
-
-   ```console
-   git clone https://github.com/emaag/interactive-decision-tree.git
-   cd interactive-decision-tree
-   ```
-
-2. Set directory permissions:
-
-   ```console
-   chmod 755 xml/
-   # Or, if necessary:
-   chmod 777 xml/
-   ```
-
-3. Configure your web server to point to the repository directory.
-
-4. Access the editor in your browser:
-
-   ```
-   http://your-domain.com/interactive-decision-tree/editTree.php
-   ```
-
-### Docker Installation
+With Docker:
 
 ```console
+git clone https://github.com/emaag/interactive-decision-tree.git
+cd interactive-decision-tree
 docker compose up --build
 ```
 
-Then open `http://localhost:8080` in your browser.
+Then open `http://localhost:8080`.
+
+Without Docker, point any web server with PHP 7.4+ at the folder, make `xml/` writable (`chmod 755 xml/`), and open `editTree.php`.
 
 ## Usage
 
@@ -113,9 +69,8 @@ define( 'EDITOR_PASSWORD_HASH', '$2y$10$...' );
 </tree>
 ```
 
-## Architectural Decisions
-
-File layout:
+<details>
+<summary>Project layout</summary>
 
 ```
 interactive-decision-tree/
@@ -136,31 +91,12 @@ interactive-decision-tree/
 └── README.md             # This file
 ```
 
+</details>
+
 ## Contributing
 
-Contributions are welcome! Please see CONTRIBUTING.md for details.
-
-### How to Contribute
-
-1. Fork the repository.
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`).
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`).
-4. Push to the branch (`git push origin feature/AmazingFeature`).
-5. Open a Pull Request.
-
-### Bug Reports
-
-Found a bug? Please open an issue on GitHub with:
-
-- Description of the problem
-- Steps to reproduce
-- Expected behavior
-- Screenshots (if applicable)
+Pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-This project is licensed under the MIT License — see the LICENSE file for details.
-
-## Support
-
-Found a bug or have a question? [Open an issue](https://github.com/emaag/interactive-decision-tree/issues) on GitHub.
+[MIT](LICENSE.md)

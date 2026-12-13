@@ -7,10 +7,6 @@ First off, thank you for considering contributing to Interactive Decision Tree! 
 - [Code of Conduct](#code-of-conduct)
 - [How Can I Contribute?](#how-can-i-contribute)
 - [Getting Started](#getting-started)
-- [Development Process](#development-process)
-- [Style Guidelines](#style-guidelines)
-- [Commit Messages](#commit-messages)
-- [Pull Request Process](#pull-request-process)
 
 ## Code of Conduct
 
